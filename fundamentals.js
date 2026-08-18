@@ -213,50 +213,360 @@
 
 
 
-const prompt = require("prompt-sync")();
+//const prompt = require("prompt-sync")();
+//
+//const day = Number(prompt("Enter a 1-7 days of the week : "));
+//
+//switch(day){
+//
+//    case 1:
+//    
+//            console.log("Sunday");
+//            break;
+//
+//    case 2:
+//        
+//            console.log("Monday");
+//            break;
+//            
+//    case 3:
+//    
+//            console.log("Tuesday");
+//            break;
+//            
+//    case 4:
+//    
+//            console.log("Wednesday");
+//            break;
+//
+//    case 5:
+//    
+//            console.log("Thursday");
+//            break;
+//
+//    case 6:
+//    
+//            console.log("Friday");
+//            break;
+//
+//    case 7:
+//    
+//            console.log("Saturday");
+//            break;
+//            
+//    default:
+//    
+//            console.log("Don't be a Stupid User!!!'");
+//            break;
+//
+//}
 
-const day = Number(prompt("Enter a 1-7 days of the week : "));
 
-switch(day){
 
-    case 1:
-    
-            console.log("Sunday");
-            break;
 
-    case 2:
-        
-            console.log("Monday");
-            break;
-            
-    case 3:
-    
-            console.log("Tuesday");
-            break;
-            
-    case 4:
-    
-            console.log("Wednesday");
-            break;
 
-    case 5:
-    
-            console.log("Thursday");
-            break;
+//11th August, 2026
 
-    case 6:
-    
-            console.log("Friday");
-            break;
 
-    case 7:
-    
-            console.log("Saturday");
-            break;
-            
-    default:
-    
-            console.log("Don't be a Stupid User!!!'");
-            break;
+//Introduction to Loops in Java
 
-}
+//WHILE LOOPS
+
+//
+//let count = 0;
+//
+//while (count < 20){
+//
+//    console.log(count);
+//    process.stdout.write(" " + count);
+//    process.stdout.write(`${count}`);
+//    count++;
+//}
+//
+
+
+
+//DO WHILE LOOPS
+
+//let count = 1;
+//
+//do{
+//    
+//    console.log(count);
+//    count++;
+//    
+//}while (count <= 20) 
+//
+
+
+//FOR LOOPS
+
+//for (let number = 0; number < 10; number++){
+//
+//    console.log(number);
+//    
+//}
+
+
+//when do we often use the for in and for off: it is always when we are dealing with objects 
+
+//for off Loops
+
+//let numbers = [2, 3, 4, 5, 6, 7];
+//
+//for (let number of numbers){
+//
+//    console.log(number);
+//}
+
+//const numbers = [2, 3, 4, 5, 6, 7];
+//
+//for (const number of numbers){
+//
+//    console.log(number);
+//}
+//
+
+//const numbers = [2, 3, 4, 5, 6, 7];
+//
+//for (let index in numbers){
+//
+//    console.log("index: ", index);
+//    console.log("value: ", numbers[index]);
+//}
+//
+
+
+//NESTED FOR LOOPS
+
+//for (let row = 1; row < 6; row++){
+//
+//    for(let column = 0; column < row; column++){
+//        
+//        process.stdout.write("*");
+//        
+//    }
+//    console.log(" ");
+//        
+//
+//}
+//
+
+
+//printing a left descending triangle
+
+
+//for (let row = 0; row < 6; row++){
+//
+//    for (space = 0; space < row; space++){
+//        process.stdout.write(" ")    
+//    }
+//
+//    for(let column = 6; column > row; column--){
+//        
+//        process.stdout.write("*");
+//        
+//    }
+//    
+//    console.log(" ");    
+//
+//}
+
+
+
+//Printing Diamond star
+
+
+//let number = 7;
+//
+//for (let row = 1; row <= number; row++) {
+//
+//    for (let space = 1; space <= number - row; space++) {
+//    
+//        process.stdout.write(" ");
+//    }
+//    for (let column = 1; column <= 2 * row - 1; column++) {
+//    
+//        process.stdout.write("*");
+//    }
+//    console.log(" ");
+//}
+//
+//for (let row = 1; row <= number - 1; row++) {
+//
+//    for (let space = 1; space <= row; space++) {
+//    
+//        process.stdout.write(" ");
+//    }
+//    for (let column = 1; column <= 2 * (number-row) - 1; column++) {
+//    
+//        process.stdout.write("*");
+//    }
+//    console.log (" ");
+//}
+//
+
+
+
+
+//Functions
+//
+//Functions declaration
+//
+
+//function getName() {
+//    console.log("Chinedu");
+//    
+//}
+//
+//getName();
+//
+
+
+//function getName() {
+//   let name = "Chinedu";
+//   return name;
+//    
+//}
+//
+//console.log(getName());
+//
+
+
+//let name = "Chinedu";
+//
+//function getName() {
+//   
+//   return name;
+//    
+//}
+//
+//console.log(getName());
+
+
+
+//function declaration
+//
+//console.log(getName());
+//
+//function getName() {
+//
+//   let name = "Chinedu";
+//   return name;
+//    
+//}
+//
+
+//function expression
+
+//let numberOne = 4;
+//let numberTwo = 6;
+//
+//const add = function(){
+//
+//    let sum = numberOne + numberTwo;
+//    return sum;
+//    
+//}
+//
+//console.log(add());
+//
+//
+
+//const numbers = [1,2,3,4,5,6];
+//
+//for(let number of numbers){
+//
+//    if (number % 2 == 0){
+//        console.log(number);
+//        
+//    }
+//    
+//}
+//
+//
+//function getEvenNumber(array){
+//    
+//    let newArray = [];
+//    
+//    for (let number of array){
+//    
+//        if (number % 2 == 0){
+//        
+//            newArray.push(number);
+//           
+//        }
+//        
+//    
+//    }
+//
+//    return newArray;
+//}
+//
+//
+//console.log (getEvenNumber(numbers));
+//
+//
+
+
+//function calculate(outerNumber) {
+//
+//    function add(){
+//    
+//        let innerNumber = 3;
+//        
+//        return innerNumber + outerNumber;
+//    
+//    }
+//    return add();
+//
+//}
+//
+//console.log(calculate(4))
+//
+//
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
