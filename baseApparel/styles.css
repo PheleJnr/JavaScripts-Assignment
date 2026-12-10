@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.navBar{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+
+}
+
+.navLinks ul{
+    list-style: none;
+    display: flex;
+    width: 500px;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+ul a{
+    text-decoration: none;
+    color: black;
+}
+
+.weAre{
+    font-size: 64px;
+    letter-spacing: 17.32px;
+    line-height: 64px;
+    font-weight: lighter;
+    color: palevioletred;
+    font-family: josefin Sans;
+
+}
+.textContainer{
+    width: 444px;
+
+}
+.comingSoon{
+    font-family: josefin Sans;
+    font-size: 64px;
+    letter-spacing: 17.32px;
+    line-height: 66px;
+}
+.hello{
+    font-size: 16px;
+    line-height: 28px;
+    color: #ce08a3;
+
+}
+.heroPage{
+    display: flex;
+    justify-content: space-around;
+    /*background-color:cornsilk;*/
+}
