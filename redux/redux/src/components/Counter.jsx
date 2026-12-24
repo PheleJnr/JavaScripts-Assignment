@@ -1,5 +1,6 @@
 import React from 'react'
-
+import {increment, decrement} from '../slices/counterSlice.js'
+import {useSelector, useDispatch} from 'react-redux'
 
 const counter = () => {
     const value = useSelector(state => state.counter.value);

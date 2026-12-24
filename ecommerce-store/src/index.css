@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Integral CF", "Arial Black", system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-heading);
+  }
+}
